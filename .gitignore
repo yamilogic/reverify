@@ -24,3 +24,5 @@ venv/
 
 # reverify durable ledgers (per-binary grounded facts)
 .reverify/
+config.bat
+node_modules
