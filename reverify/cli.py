@@ -48,6 +48,8 @@ except ImportError:  # run directly as a script: ``python reverify/cli.py ...``
     from exebench import functions_equiv_verify
 
 
+import utils.transport
+import utils.session
 def load_input_bytes(input_val: str, offset: int = 0, length: int = 0) -> bytes:
     """Load bytes from a hex string or from a file path."""
     if os.path.exists(input_val):
